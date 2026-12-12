@@ -3,16 +3,24 @@ import { profile } from "./profile";
 
 describe("portfolio profile content", () => {
   it("keeps the requested professional title and hero summary", () => {
-    expect(profile.title).toBe("Software Developer | QA Automation & Social Media");
-    expect(profile.hero.description).toBe("Software developer from Vijayawada, India. QA automation engineer turned social media manager at Wysera. Passionate about software quality and seamless digital experiences.");
+    expect(profile.title).toBe("QA Engineer | QA Automation");
+    expect(profile.hero.description).toContain("QA Engineer at Wysera since May 2026");
+    expect(profile.hero.description).not.toContain("social media");
   });
 
-  it("keeps the experience entries in newest-first order", () => {
+  it("shows continuous QA experience at Wysera since May 2026", () => {
     expect(profile.experience.map(({ company, role, dates }) => [company, role, dates])).toEqual([
-      ["Wysera", "Social Media Manager", "Sep 2026 – Present"],
-      ["Wysera", "QA Engineer", "May 2026 – Aug 2026"],
+      ["Wysera", "QA Engineer", "May 2026 – Present"],
       ["Connexr Solutions Pvt. Ltd.", "Quality Assurance Analyst", "Jan 2026 – Apr 2026"],
     ]);
+  });
+
+  it("lists both internships without requiring downloadable certificate files", () => {
+    expect(profile.certifications.map(({ title, organization, dates }) => [title, organization, dates])).toEqual([
+      ["Artificial Intelligence Internship", "AIMER Society", "July 18, 2024"],
+      ["Machine Learning Internship", "SkillDzire", "December 16, 2024 – April 12, 2025"],
+    ]);
+    expect(profile.certifications[0]?.details).toBe("120 hours over 8 weeks");
   });
 
   it("keeps the skills section focused on two or three major skills", () => {
@@ -34,6 +42,6 @@ describe("portfolio profile content", () => {
 
   it("uses matching profile values for SEO", () => {
     expect(profile.seo.title).toContain(profile.title);
-    expect(profile.seo.description).toContain("QA automation");
+    expect(profile.seo.description).toContain("test automation");
   });
 });

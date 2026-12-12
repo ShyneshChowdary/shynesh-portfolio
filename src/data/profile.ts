@@ -3,13 +3,13 @@ const email = "raparlashynesh75@gmail.com";
 
 export const profile = {
   name: "Shynesh Raparla",
-  title: "Software Developer | QA Automation & Social Media",
+  title: "QA Engineer | QA Automation",
   tagline: "I build quality software.",
   hero: {
     intro: "Hi, my name is",
-    title: "Software Developer | QA Automation & Social Media",
+    title: "QA Engineer | QA Automation",
     description:
-      "Software developer from Vijayawada, India. QA automation engineer turned social media manager at Wysera. Passionate about software quality and seamless digital experiences.",
+      "QA Engineer at Wysera since May 2026, focused on test automation with Playwright, Python, and TypeScript. Passionate about software quality and seamless digital experiences.",
     contactLabel: "Get In Touch",
     contactHref: "#contact",
   },
@@ -23,6 +23,7 @@ export const profile = {
       { label: "Skills", href: "#skills" },
       { label: "Projects", href: "#projects" },
       { label: "Education", href: "#education" },
+      { label: "Certifications", href: "#certifications" },
       { label: "Resume", href: "#resume" },
       { label: "Contact", href: "#contact" },
     ],
@@ -33,23 +34,19 @@ export const profile = {
     skills: { number: "03.", title: "Skills" },
     projects: { number: "04.", title: "Projects" },
     education: { number: "05.", title: "Education" },
-    resume: { number: "06.", title: "Resume" },
-    contact: { number: "07.", eyebrow: "What's Next?", title: "Get In Touch" },
+    certifications: { number: "06.", title: "Certifications" },
+    resume: { number: "07.", title: "Resume" },
+    contact: { number: "08.", eyebrow: "What's Next?", title: "Get In Touch" },
   },
   about: [
-    "I work at Wysera, where I started in QA and Playwright test automation using Python and TypeScript.",
-    "Since September 2026, I’ve managed social content and content calendars, combining a technical foundation with clear, consistent communication.",
+    "I work as a QA Engineer at Wysera, focusing on Playwright test automation with Python and TypeScript.",
+    "I have worked in quality assurance since joining Wysera in May 2026, helping deliver reliable software and seamless digital experiences.",
   ],
   experience: [
     {
       company: "Wysera",
-      role: "Social Media Manager",
-      dates: "Sep 2026 – Present",
-    },
-    {
-      company: "Wysera",
       role: "QA Engineer",
-      dates: "May 2026 – Aug 2026",
+      dates: "May 2026 – Present",
     },
     {
       company: "Connexr Solutions Pvt. Ltd.",
@@ -93,7 +90,21 @@ export const profile = {
       dates: "Nov 2021 – Apr 2026",
     },
   ],
-  certifications: [],
+  certifications: [
+    {
+      title: "Artificial Intelligence Internship",
+      organization: "AIMER Society",
+      collaboration: "Andhra Pradesh State Council of Higher Education",
+      dates: "July 18, 2024",
+      details: "120 hours over 8 weeks",
+    },
+    {
+      title: "Machine Learning Internship",
+      organization: "SkillDzire",
+      collaboration: "Andhra Pradesh State Council of Higher Education",
+      dates: "December 16, 2024 – April 12, 2025",
+    },
+  ],
   resume: {
     url: "/Shynesh_Resume.pdf",
     downloadLabel: "Download Resume",
@@ -121,9 +132,9 @@ export const profile = {
     copyrightPrefix: "©",
   },
   seo: {
-    title: "Shynesh Raparla — Software Developer | QA Automation & Social Media",
+    title: "Shynesh Raparla — QA Engineer | QA Automation",
     description:
-      "Shynesh Raparla is a software developer focused on QA automation and social media at Wysera. Explore experience, projects, skills, education, and resume.",
+      "Shynesh Raparla is a QA Engineer at Wysera, focused on test automation and software quality. Explore experience, projects, skills, education, certifications, and resume.",
     author: "Shynesh Raparla",
     openGraphType: "website",
     twitterCard: "summary_large_image",

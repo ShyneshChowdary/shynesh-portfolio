@@ -4,3 +4,5 @@
 - [x] Clarify the preview was not paused and verify the mobile Contact menu reaches its section.
 - [x] Make mobile anchor scrolling happen after the collapsing menu finishes, then verify it reaches the section.
 - [x] Replace the contact email and resume with the latest uploaded version.
+- [x] Replace the Wysera marketing role with continuous QA experience and remove marketing copy.
+- [x] Add both internship certificates as text-only portfolio entries and verify the profile tests.
